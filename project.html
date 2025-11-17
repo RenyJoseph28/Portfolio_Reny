@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <title>My Projects - Amruth's Portfolio</title>
+    <title>My Projects - Reny's Portfolio</title>
 
     <style>
         .project-content {
@@ -24,84 +24,81 @@
 
 <body>
     <header>
-        <a href="index.html" class="logo1">AMR</a>
+        <a href="index.html" class="logo1">RJ</a>
         <i class="fa-solid fa-bars" id="menu-icon"></i>
         <nav>
             <a href="index.html"> Home</a>
-            <a href="https://drive.google.com/file/d/1ISjqEDyy6pC4yHq4OYkey-6l-t3t-BjC/view?usp=sharing">Resume</a>
+            <a href="https://drive.google.com/file/d/1hgUmlNJXobZA9wZVhilATjnDn8yIC7Te/view?usp=drive_link">Resume</a>
             <a href="project.html" class="active">Projects</a>
             <a href="education.html">Education</a>
             <a href="service.html" >Services</a>
-            <a href="mailto:amruthkciby@gmail.com" >Contact</a>
+             <a href="testimonials.html" >Testimonials</a>
+            <a href="mailto:renyjoseph28@gmail.com" >Contact</a>
         </nav>
     </header>
 
     <main>
-        <section class="page-section">
-            <h2 class="section-title">My <span>Projects</span></h2>
+    <section class="page-section">
+    <h2 class="section-title">My <span>Work</span></h2>
 
-            <div class="tab-links">
-                <button class="tab-btn active" data-tab="python">Python</button>
-                <button class="tab-btn" data-tab="iot">IoT</button>
-                <button class="tab-btn" data-tab="java">Java</button>
-            </div>
+    <!-- NEW TAB BUTTONS -->
+    <div class="tab-links">
+        <button class="tab-btn active" data-tab="python">Python Full Stack</button>
+        <button class="tab-btn" data-tab="icsg">React</button>
+ 
+    </div>
 
-            <div id="python" class="project-content active">
-                <div class="project-box">
-                    <img src="image1.png" alt="Advo-Chat Screenshot">
-                    <div class="project-info">
-                        <h4>AI-Based Advo-Chat</h4>
-                        <p>A web platform connecting users with lawyers based on specialization. Features a searchable IPC database and an AI chatbot to assist unregistered users in finding legal help efficiently.</p>
-                        <p><i>Technology Used: Python, Django, DBsqlite</i></p>
-                        <div class="project-links">
-                            <a href="https://github.com/Amruthkciby/ADVOCHAT" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
-                            <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-box">
-                    <img src="image5.png" alt="City360 Screenshot">
-                    <div class="project-info">
-                        <h4>City360 - Online Service Booking</h4>
-                        <p>Developed a web platform for booking home services with user authentication, scheduling the services, and payment
-integration.</p>
-                        <p><i>Technology Used: Python, Django, MySQL, HTML, CSS, Javascript</i></p>
-                        <div class="project-links">
-                            <a href="https://github.com/Amruthkciby/city360" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
-                            <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
-                        </div>
-                    </div>
-                </div>
+    <div id="python" class="project-content active">
+
+    <div class="project-box">
+        <img src="mainsite.png" alt="MGU Innovation Foundation">
+        <div class="project-info">
+            <h4>MGU Innovation Foundation</h4>
+            <p>Enterprise portal for innovation, funding, and startup incubation.</p>
+            <div class="project-links">
+                <a href="https://mguif.com/" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Website</a>
             </div>
-            <div id="iot" class="project-content">
-                <div class="project-box">
-                    <img src="image3.jpg" alt="Robin Screenshot">
-                    <div class="project-info">
-                        <h4>Robin (Robotic Bin) - Waste Management Using IoT</h4>
-                        <p>This project revolutionizes waste management by using IoT sensors to track bin fill levels for timely collection. It features automated lids for touchless, hygienic operation.</p>
-                        <p><i>Technologies Used: Arduino UNO, Servo Motor, GSM, Ultrasonic Sensor</i></p>
-                        <div class="project-links">
-                            <a href="https://github.com/Amruthkciby/SMART-DUSTBIN" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
-                            <a href="https://drive.google.com/file/d/1OffSjDgHjtPWb-sB2FNy-XQg2JmGxBwT/view?usp=sharing" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
-                        </div>
-                    </div>
-                </div>
+        </div>
+    </div>
+
+    <div class="project-box">
+        <img src="icsg.png" alt="ICSG World">
+        <div class="project-info">
+            <h4>ICSG World</h4>
+            <p>Centre for Sustainable Governance — awareness and policy website.</p>
+            <div class="project-links">
+                <a href="http://icsg.world/" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Website</a>
             </div>
-            <div id="java" class="project-content">
-                <div class="project-box">
-                    <img src="image2.png" alt="Betx Screenshot">
-                    <div class="project-info">
-                        <h4>Betx - Online Betting Application</h4>
-                        <p>An online platform for real-time cricket betting, allowing users to securely place bets on live matches. The system empowers administrators to manage bets transparently.</p>
-                        <p><i>Technologies Used: JSP, Java, HTML, CSS, MySQL</i></p>
-                        <div class="project-links">
-                            <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> Code</a>
-                            <a href="#" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
-                        </div>
-                    </div>
-                </div>
+        </div>
+    </div>
+
+    <div class="project-box">
+        <img src="hpc.png" alt="HPC Paramastra">
+        <div class="project-info">
+            <h4>HPC Paramastra</h4>
+            <p>High performance computing platform for research and academia.</p>
+            <div class="project-links">
+                <a href="https://hpcparamastra.mguif.com/" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Website</a>
             </div>
-            </section>
+        </div>
+    </div>
+
+    <div class="project-box">
+        <img src="incubation.png" alt="MGUIF Incubation">
+        <div class="project-info">
+            <h4>MGUIF Incubation</h4>
+            <p>Startup resource, mentor, and funding platform for entrepreneurs.</p>
+            <div class="project-links">
+                <a href="https://incubation.mguif.com/" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i> Website</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+</section>
+
     </main>
     
     <script>
